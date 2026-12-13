@@ -227,29 +227,3 @@ WHERE emp_name LIKE '%a';
 SELECT *
 FROM employees
 WHERE emp_name LIKE '_a%';
-
-
-/*
-===============================================================================
-DAY 1 REVIEW NOTES
-
-Submitted work review:
-- Correct after correction: Q1-Q16, Q18 and Q20.
-- Q17: The final LIMIT 1 OFFSET 1 query correctly returns the second row
-  in salary-descending order for this dataset. DISTINCT is included above
-  to express the second distinct salary.
-- Q19: The submitted query omitted salary > 60000 and misspelled Bangalore.
-  The corrected query above includes all three requested conditions.
-- Early syntax/column-name errors were corrected during the session:
-  name -> emp_name
-  deptartment -> department
-  ORDER BY salary DESC
-  LIMIT 3 (space required between LIMIT and 3)
-
-Day 1 topics practised:
-SELECT, DISTINCT, WHERE, comparison operators, AND, IN, NOT IN, BETWEEN,
-LIKE, ORDER BY, DESC, LIMIT and OFFSET.
-
-Next: Day 2 - logical filtering, pattern matching and sorting practice.
-===============================================================================
-*/
