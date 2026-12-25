@@ -137,7 +137,3 @@ LEFT JOIN employees e
 GROUP BY d.dept_id, d.department_name
 ORDER BY d.department_name;
 
-
--- =========================================================
--- END OF DAY 11 SOLUTIONS
--- =========================================================
